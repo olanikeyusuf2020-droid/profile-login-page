@@ -1,0 +1,134 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: 0;
+        }
+        html{
+            font-size: 45.5%;
+        }
+        .container{
+            width: 100%;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+        .form-wrapper{
+            width: 100rem;
+            height: 70rem;
+            box-shadow: 0 0 2rem rgba(0, 0, 0, 0.3);
+            border-radius: 3rem;
+            overflow: hidden;
+            position: relative;
+        }
+        .banner{
+            width: 30rem;
+            top: 25%;
+            left: -30rem;
+            position: absolute;
+            align-items: center;
+            z-index: 100;
+            transition: 0.6s;
+        }
+        .banner h1{
+            font-size: 4rem;
+            margin-bottom: 3rem;
+        }
+        .banner p{
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+        .green{
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: linear-gradient(to right, #055674, #12bdf9);
+            transition: width 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+            z-index: 50;
+        }
+        .green button{
+            width: 16rem;
+            height: 5rem;
+            position: absolute;
+            top: 50%;
+            left: 40%;
+            border: 0.1rem solid #fff;
+            border-radius: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3rem;
+            transform: translateY(-50%);
+            cursor: pointer;
+            background: transparent;
+        }
+        .signup-form{
+            width: 70rem;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+        }
+        .signup-form h1{
+            font-size: 4rem;
+            margin-bottom: 3rem;
+            color: #0e83ad;
+        }
+        .signup-form p{
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #12bdf9;
+        }
+        .social-media{
+            display: flex;
+        }
+        .social-media i{
+            width: 3rem;
+            height: 3rem;
+            font-size: 3rem;
+            border: 0.1rem solid #555;
+            border-radius: 50%;
+            margin-left: 3rem;
+            color: #000;
+            text-align: center;
+            padding: 2rem;
+        }
+        .input-group{
+            position: relative;
+        }
+        .input-group i{
+            font-size: 2rem;
+            top: 25%;
+            left: 1rem;
+        }
+        .input-group input{
+            width: 38rem;
+            height: 3rem;
+            border: 0.1rem solid #fff;
+            background: #12bdf9;
+            color: #000;
+            border-radius: 3rem;
+            padding: 1rem 1rem 1rem 1rem;
+        }
+        .signup-form button{
+            width: 16rem;
+            height: 5rem;
+            border: 0.1rem solid #555;
+            border-radius: 3rem;
+            margin-left: 15rem;
+            letter-spacing: 0.3rem;
+            text-transform: uppercase;
+            cursor: pointer;
+        }
+        .container.change .signup-form{
+            left: 40rem;
+        }
+        .container.change .banner{
+            left: 5rem;
+        }
+        .container.change .green{
+            width: 40%;
+        }
